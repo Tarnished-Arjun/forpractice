@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tables and Lists Styling</title>
+
+  <style>
+    /* 🔥 TABLE STYLING */
+    table {
+      width: 80%;
+      margin: 20px auto;
+      border-collapse: collapse;
+      font-family: Arial, sans-serif;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    th {
+      background-color: #333;
+      color: white;
+      padding: 12px;
+    }
+
+    td {
+      padding: 10px;
+      text-align: center;
+      border-bottom: 1px solid #ddd;
+    }
+
+    tr:nth-child(even) {
+      background-color: #f2f2f2;
+    }
+
+    tr:hover {
+      background-color: #ddd;
+    }
+
+    /* 📋 LIST STYLING */
+    ul {
+      list-style: none;
+      width: 300px;
+      margin: 20px auto;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    ul li {
+      background: #f4f4f4;
+      margin: 8px 0;
+      padding: 10px;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    ul li:hover {
+      background: #ddd;
+    }
+
+    /* 🔥 CUSTOM BULLET */
+    ul li::before {
+      content: "🔥 ";
+      color: red;
+    }
+
+    /* 🔢 ORDERED LIST */
+    ol {
+      width: 300px;
+      margin: 20px auto;
+      font-family: Arial, sans-serif;
+    }
+
+    ol li {
+      margin: 6px 0;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h2 style="text-align:center;">Student Table</h2>
+
+  <!-- 📊 TABLE -->
+  <table>
+    <tr>
+      <th>Name</th>
+      <th>Age</th>
+      <th>Course</th>
+    </tr>
+    <tr>
+      <td>Arjun</td>
+      <td>20</td>
+      <td>AI & ML</td>
+    </tr>
+    <tr>
+      <td>Rahul</td>
+      <td>21</td>
+      <td>Data Science</td>
+    </tr>
+    <tr>
+      <td>Priya</td>
+      <td>19</td>
+      <td>Cyber Security</td>
+    </tr>
+  </table>
+
+  <h2 style="text-align:center;">Unordered List</h2>
+
+  <!-- 📋 UNORDERED LIST -->
+  <ul>
+    <li>Machine Learning</li>
+    <li>Web Development</li>
+    <li>Cyber Security</li>
+  </ul>
+
+  <h2 style="text-align:center;">Ordered List</h2>
+
+  <!-- 🔢 ORDERED LIST -->
+  <ol>
+    <li>Collect Data</li>
+    <li>Train Model</li>
+    <li>Evaluate Results</li>
+  </ol>
+
+</body>
+</html>

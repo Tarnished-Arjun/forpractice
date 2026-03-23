@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Title</title>
+        <style>
+            body{
+                margin:0;
+                font-family: Arial, Helvetica, sans-serif;
+            }
+
+            .header{
+                background-color: antiquewhite;
+                color: aqua;
+                text-align: center;
+                padding: 20px;
+            }
+
+            .nav{
+                background-color: beige;
+                color: chartreuse;
+                padding: 10px;
+            }
+
+            .container{
+                display: flex;
+            }
+
+            .content{
+                width: 70px;
+                padding: 20px;
+                background: #f2f2f2;
+            }
+
+            .sidebar{
+                width:30%;
+                padding:20px;
+                background: #ddd;
+            }
+
+            .footer{
+                background: #333;
+                color: white;
+                text-align: center;
+                padding: 20px;
+
+            }
+        </style>
+    </head>
+    <body>
+       
+        <h1>My first heading</h1>
+        <p> My first paragraph</p>
+        <p>Checking <b>Bold</b> tag , <u>Underline</u> tag,
+            <em>Emphasis </em> tag,
+
+        </p>
+        <p> <small>Defining small texts</small></p>
+        <p> <strong> Defing Important texts</strong></p>
+        <p> <mark>Once upon a time</mark>, there <ins>lived a man named Cons</ins>. He was the <del>most respected swordsman</del> of his entire village. sub<sub>script</sub> super<sup>Script</sup></p>
+        <p>He was <abbr>born to a</abbr> peasant family, <bdo>starving everyday</bdo>, nothing to drink or eat. <blockquote> had to beg to even earn a coin even then it wa barely enough for one peron let alone a whole family</blockquote>. <cite>Most of the days</cite> <q>they had to starve themselves</q></p>
+        <address>Revathy, puliyarthala, Trivandum,kerala</address>
+        <a href =" https://search.brave.com/search?q=rick+roll ">Link</a>
+        <img src="https://imgs.search.brave.com/akGRBvTfmsLPMe90-tZnC_Dwn-QSGeNjarNZZuEkydQ/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9wcmV2/aWV3LnJlZGQuaXQv/anVzdC1qb2luZWQt/dGhlLWthd2FzYWtp/LXp4NHJyLWZhbWls/eS12MC11aWxuYzBl/bnZjbmcxLmpwZz93/aWR0aD02NDAmY3Jv/cD1zbWFydCZhdXRv/PXdlYnAmcz05M2I0/ZjZmNDEwMTUzYzUx/MTgwZDM3YzliNjI1/YTc5MWYzZmFjY2R" alt="Error Occured">
+
+        <ul >List of liter bikes
+            <li>Zx10rr
+            </li>
+            <li>
+                s1000rr
+            </li>
+            <li> Panigale v4</li>
+            <li> RSV4</li>
+        </ul>
+        <ol type="1">List of liter bikes
+            <li>Zx10rr
+            </li>
+            <li>
+                s1000rr
+            </li>
+            <li> Panigale v4</li>
+            <li> RSV4</li>
+
+        </ol>
+        <table>
+            <caption>Bike CCs</caption>
+            <thead>
+            <tr>
+                <th> Bikes</th>
+                <th> CC</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr> 
+                <td> Zx10rr</td>
+                <td>998</td>
+            </tr>
+            <tr>
+                <td>zx4rr</td>
+                <td>399</td>
+            </tr>
+            </tbody>
+
+            
+
+        </table>
+        <form action="index.html" method="post" autocomplete="on">
+            <fieldset>
+                <legend>Login Informations</legend>
+             <label> Username</label>
+            <input type="text" value="">
+            <br><br>
+
+            <label> Password</label>
+            <input type="password" value="">
+            <br><br>
+            </fieldset>
+
+            <label>submit</label>
+            <input type="submit" value="Click here">
+            <br><br>
+
+            <label>Reset</label>
+            <input type="reset" value="reset">
+            <br><br>
+
+            <label>Choose a Bike</label>
+            <select>
+                <option>BMW S1000RR</option>
+                <option>Kawasaki Zx4RR</option>
+                <option>yamaha R1</option>
+                <option>Kawasaki zx10RR</option>
+            </select>
+            <br><br>
+            <select>
+                <optgroup label="German Bikes">
+                    <option>BMW S1000RR</option>
+                    <option>BMW M1000RR</option>
+
+                </optgroup>
+                <optgroup label = " Japanese Bikes">
+                    <option> Kawasaki Zx10R</option>
+                    <option> Yamaha R1M</option>
+                </optgroup>
+            </select>
+            <label> Select a Browser</label>
+            <input list="Browsers">
+            <datalist id="Browsers">
+                <option>Edge</option>
+                <option>Brave</option>
+                <option>Chrome</option>
+            </datalist>
+            
+        </form>
+        <form oninput="result.value  = parseInt(a.value) + parseInt(b.value)">
+            <input type="number" id="a">+<input type="number" id="b">=<output name="result"></output> 
+        </form> 
+        <audio controls autoplay muted>
+            <source src = "horse.ogg" type="audio/ogg">
+            <source src = "horse.mp3" type=" Audio/mpeg">
+            Your Browser does not support the <audio> element
+        </audio>
+        <video width = "300" height="200" controls autoply>
+            <source src = "/html5/foo.ogg" type = "video/ogg"/>
+            <source src = "/html5/foo.mp4" type = "video/mp4"/>
+            Your Browser does not support the <video> element
+
+        </video>
+        
+
+
+    </body>
+
+</html>

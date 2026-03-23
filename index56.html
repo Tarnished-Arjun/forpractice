@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Game UI</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0a0a0a;
+            color: white;
+        }
+
+        /* 🔥 NAVBAR */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px;
+            background: #111;
+            border-bottom: 2px solid cyan;
+        }
+
+        .logo {
+            color: cyan;
+            font-size: 24px;
+            letter-spacing: 2px;
+        }
+
+        .menu a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .menu a:hover {
+            color: cyan;
+            text-shadow: 0 0 10px cyan;
+        }
+
+        /* 🎮 MAIN SECTION */
+        .main {
+            height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .title {
+            font-size: 60px;
+            margin-bottom: 40px;
+            animation: glitch 1s infinite;
+        }
+
+        @keyframes glitch {
+            0% { transform: translate(0); }
+            25% { transform: translate(-2px, 2px); }
+            50% { transform: translate(2px, -2px); }
+            75% { transform: translate(-2px, -2px); }
+            100% { transform: translate(0); }
+        }
+
+        /* 🔥 BUTTON */
+        .btn {
+            padding: 15px 40px;
+            border: 2px solid cyan;
+            background: transparent;
+            color: cyan;
+            font-size: 20px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: cyan;
+            color: black;
+            box-shadow: 0 0 10px cyan,
+                        0 0 20px cyan,
+                        0 0 40px cyan;
+        }
+
+        /* ⚡ CARD SECTION */
+        .cards {
+            display: flex;
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .card {
+            width: 150px;
+            height: 200px;
+            background: #111;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 20px cyan;
+        }
+
+    </style>
+
++-
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <div class="logo">SENTINEL UI</div>
+        <div class="menu">
+            <a href="#">Home</a>
+            <a href="#">Agents</a>
+            <a href="#">Weapons</a>
+            <a href="#">Settings</a>
+        </div>
+    </div>
+
+    <!-- MAIN -->
+    <div class="main">
+        <div class="title">SYSTEM ONLINE</div>
+
+        <button class="btn">START MISSION</button>
+
+        <div class="cards">
+            <div class="card">DUELIST</div>
+            <div class="card">INITIATOR</div>
+            <div class="card">SENTINEL</div>
+        </div>
+    </div>
+    <a href="https://google.com">
+    <button class="btn">DUELIST</button>
+</a>
+</body>
+</html>

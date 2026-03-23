@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SYSTEM OVERRIDE</title>
+
+    <style>
+        body {
+            margin: 0;
+            background: black;
+            color: #00ffcc;
+            font-family: monospace;
+            overflow: hidden;
+        }
+
+        .terminal {
+            padding: 20px;
+            height: 100vh;
+            white-space: pre-line;
+            font-size: 18px;
+        }
+
+        .start {
+            position: absolute;
+            bottom: 50px;
+            left: 50%;
+            transform: translateX(-50%);
+            padding: 15px 40px;
+            border: 2px solid #00ffcc;
+            background: transparent;
+            color: #00ffcc;
+            cursor: pointer;
+        }
+
+        .start:hover {
+            background: #00ffcc;
+            color: black;
+        }
+
+        /* ⚡ Flicker */
+        .flicker {
+            animation: flicker 0.1s infinite;
+        }
+
+        @keyframes flicker {
+            0% { opacity: 1; }
+            50% { opacity: 0.3; }
+            100% { opacity: 1; }
+        }
+
+        /* 🔴 Alert */
+        .alert {
+            color: red;
+        }
+
+        /* 💀 Final message */
+        .final {
+            position: absolute;
+            top: 40%;
+            width: 100%;
+            text-align: center;
+            font-size: 40px;
+            color: red;
+            animation: glitch 0.3s infinite;
+        }
+
+        @keyframes glitch {
+            0% { transform: translate(0); }
+            25% { transform: translate(-3px, 3px); }
+            50% { transform: translate(3px, -3px); }
+            75% { transform: translate(-3px, -3px); }
+            100% { transform: translate(0); }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="terminal" id="terminal"></div>
+    <button class="start" onclick="init()">INITIALIZE SYSTEM</button>
+
+    <script>
+        const lines = [
+            "Booting Sentinel Core...",
+            "Loading neural interface...",
+            "Establishing connection...",
+            "Injecting protocols...",
+            "Bypassing firewall...",
+            "Decrypting layers...",
+            "Access granted...",
+            "Scanning system...",
+            "WARNING: Unknown entity detected...",
+            "Attempting override..."
+        ];
+
+        let i = 0;
+        let terminal = document.getElementById("terminal");
+
+        function typeLine() {
+            if (i < lines.length) {
+                terminal.innerHTML += lines[i] + "\n";
+                i++;
+                setTimeout(typeLine, 300);
+            } else {
+                takeover();
+            }
+        }
+
+        function init() {
+            document.querySelector(".start").style.display = "none";
+            typeLine();
+        }
+
+        function takeover() {
+            document.body.classList.add("flicker");
+
+            setTimeout(() => {
+                terminal.innerHTML += "\nSYSTEM BREACH DETECTED\n";
+                terminal.classList.add("alert");
+            }, 800);
+
+            setTimeout(() => {
+                terminal.innerHTML += "\nCONTROL LOST...\n";
+            }, 1500);
+
+            setTimeout(() => {
+                document.body.classList.remove("flicker");
+
+                let final = document.createElement("div");
+                final.className = "final";
+                final.innerText = "YOU HAVE BEEN COMPROMISED";
+                document.body.appendChild(final);
+            }, 2500);
+
+            // 💀 PERFECT TIMED BETRAYAL
+            setTimeout(() => {
+                window.location.href = "https://www.youtube.com/watch?v=dQw4w9WgXcQ";
+            }, 3500);
+        }
+    </script>
+
+</body>
+</html>
